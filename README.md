@@ -29,16 +29,25 @@ A real-time collaborative drawing application where multiple users can draw simu
    - Navigate to `http://localhost:3000` in your browser
    - The app will automatically connect and join a default room
 
-### Deployment to Vercel
+## Deploy to Railway
 
-See deployment instructions below.
+Railway is the recommended platform for this WebSocket application.
+
+1. **Go to [railway.app](https://railway.app)**
+2. **Sign up/Login** (free account)
+3. **Click "Start a New Project"**
+4. **Select "Deploy from GitHub repo"**
+5. **Connect your GitHub** and select your repository
+6. **Railway auto-detects Node.js** and deploys automatically
+
+Your app will be live at `https://yourapp.up.railway.app`
 
 ## Testing with Multiple Users
 
-1. **Same computer**: Open multiple browser tabs/windows to `http://localhost:3000`
-2. **Different computers**: Access `http://[your-ip]:3000` from other devices on the same network
-3. **Specific rooms**: Add `?room=roomname` to the URL to join specific rooms
-   - Example: `http://localhost:3000?room=team-meeting`
+1. **Same computer**: Open multiple browser tabs to the same URL
+2. **Different computers**: Share the Railway URL with others
+3. **Private rooms**: Add `?room=roomname` to the URL for specific rooms
+   - Example: `https://yourapp.up.railway.app?room=team-meeting`
 
 ## Controls
 
@@ -53,31 +62,6 @@ See deployment instructions below.
 - **Color**: Click the color picker to change brush color
 - **Stroke Width**: Use the slider to adjust brush/eraser size
 
-## Technical Features
-
-- **Smooth drawing**: Uses HTML5 Canvas with optimized drawing operations
-- **Real-time sync**: WebSocket-based communication with Socket.io
-- **Performance**: Throttled cursor updates and efficient canvas rendering
-- **Mobile support**: Touch events for mobile devices
-- **Responsive**: Adapts to different screen sizes
-
-## Known Limitations
-
-- Canvas size is fixed to the viewport size
-- No persistence - drawings are lost when all users leave the room
-- No authentication - users are identified by session ID only
-- Limited to 10 predefined user colors (cycles after 10 users)
-- No drawing layers or advanced tools
-
-## Time Spent
-
-Approximately 4-5 hours of development time:
-- Backend architecture and WebSocket handling: 1.5 hours
-- Canvas drawing implementation: 1.5 hours  
-- Real-time synchronization and conflict resolution: 1 hour
-- UI/UX and responsive design: 1 hour
-- Testing and bug fixes: 30 minutes
-
 ## Browser Compatibility
 
 Tested and working on:
@@ -85,7 +69,3 @@ Tested and working on:
 - Firefox 88+
 - Safari 14+
 - Edge 90+
-
-## Architecture
-
-See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed technical documentation.
