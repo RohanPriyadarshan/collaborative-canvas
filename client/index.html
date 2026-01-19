@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborative Drawing Canvas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="toolbar">
+            <div class="tool-group">
+                <button id="brush-tool" class="tool-btn active" data-tool="brush">Brush</button>
+                <button id="eraser-tool" class="tool-btn" data-tool="eraser">Eraser</button>
+            </div>
+            
+            <div class="tool-group">
+                <label for="color-picker">Color:</label>
+                <input type="color" id="color-picker" value="#000000">
+            </div>
+            
+            <div class="tool-group">
+                <label for="stroke-width">Width:</label>
+                <input type="range" id="stroke-width" min="1" max="50" value="5">
+                <span id="width-display">5</span>
+            </div>
+            
+            <div class="tool-group">
+                <button id="undo-btn" class="action-btn" disabled>Undo</button>
+                <button id="redo-btn" class="action-btn" disabled>Redo</button>
+            </div>
+            
+            <div class="tool-group">
+                <span id="room-info">Room: <span id="room-id">-</span></span>
+            </div>
+        </div>
+        
+        <div class="canvas-container">
+            <canvas id="drawing-canvas"></canvas>
+            <div id="cursors-overlay"></div>
+        </div>
+        
+        <div class="users-panel">
+            <h3>Online Users</h3>
+            <div id="users-list"></div>
+        </div>
+        
+        <div id="connection-status" class="status-indicator">Connecting...</div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="canvas.js"></script>
+    <script src="socket.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
