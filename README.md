@@ -29,19 +29,6 @@ A real-time collaborative drawing application where multiple users can draw simu
    - Navigate to `http://localhost:3000` in your browser
    - The app will automatically connect and join a default room
 
-## Deploy to Railway
-
-Railway is the recommended platform for this WebSocket application.
-
-1. **Go to [railway.app](https://railway.app)**
-2. **Sign up/Login** (free account)
-3. **Click "Start a New Project"**
-4. **Select "Deploy from GitHub repo"**
-5. **Connect your GitHub** and select your repository
-6. **Railway auto-detects Node.js** and deploys automatically
-
-Your app will be live at `https://yourapp.up.railway.app`
-
 ## Testing with Multiple Users
 
 1. **Same computer**: Open multiple browser tabs to the same URL
